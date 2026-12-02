@@ -73,6 +73,7 @@ A curated list of resources for programming with Noir.
 ### Social
 
 - [anoncast](https://anoncast.org/) ([source code](https://github.com/Slokh/anoncast)) - anonymous X and Farcaster posting
+- [Isoloir](https://isoloir.maxisaacs.com/) ([source code](https://github.com/MaxwellIsaacs/isoloir)) - anonymous polls with in-browser Noir membership proofs and a signed log anyone can recount
 
 ### Infrastructure
 
