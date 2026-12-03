@@ -78,6 +78,7 @@ A curated list of resources for programming with Noir.
 
 - [Aztec](https://aztec.network/) ([source code](https://github.com/AztecProtocol/aztec-packages)) - privacy-first blockchain supporting smart contracts in Noir
 - [Interfold](https://www.theinterfold.com/) ([source code](https://github.com/gnosisguild/interfold)) - private shared state protocol
+- [VeilPass](https://veilpass.dev/) ([source code](https://github.com/irham3/veilpass)) - private eligibility login for Stellar dApps using browser-side UltraHonk membership proofs
 
 ## Libraries
 
