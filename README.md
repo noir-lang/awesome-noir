@@ -202,6 +202,7 @@ A curated list of resources for programming with Noir.
 ### Security
 
 - [Lampe](https://github.com/reilabs/lampe) by Reilabs - formal verification of Noir programs with Lean
+- [twinwit](https://github.com/nihat99/twinwit) - checks whether the outputs of a compiled Noir program are uniquely determined by its inputs, and returns two witnesses with the same inputs and different outputs when they are not
 
 ### Library-related
 
